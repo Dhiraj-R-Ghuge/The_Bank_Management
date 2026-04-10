@@ -1,0 +1,4 @@
+Add nessary dependencies (Spring Security, and jwt  dependecies)
+Add password field to user entity (encrpt the password)
+Create four clasess . 3 to handle jwt issues and 1 for security configuration
+add a bean of userDetailsService to handle fetching users by username
